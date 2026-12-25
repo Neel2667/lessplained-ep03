@@ -1,0 +1,585 @@
+{
+  "episode": "Ep03",
+  "slug": "solar_superstorm",
+  "title": "The Solar Storm That Missed Earth by 9 Days",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_sec": 568.132,
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Nine Days From Darkness",
+      "start": 0.0,
+      "end": 72.75,
+      "dur": 72.75,
+      "words": [],
+      "shots": [
+        {
+          "id": "S01",
+          "start": 0.0,
+          "end": 6.062,
+          "summary": "Cosmic wide: peaceful blue Earth orbiting with star twinkle & orbital trail"
+        },
+        {
+          "id": "S02",
+          "start": 6.062,
+          "end": 12.125,
+          "summary": "Camera whips to Earth empty orbital path 9 days behind; ghost outline pulses"
+        },
+        {
+          "id": "S03",
+          "start": 12.125,
+          "end": 18.188,
+          "summary": "Date stamp JULY 23, 2012 morphs out of golden solar plasma ring"
+        },
+        {
+          "id": "S04",
+          "start": 18.188,
+          "end": 24.25,
+          "summary": "Sun erupts: coral/gold coronal mass ejection curls outward like a whip"
+        },
+        {
+          "id": "S05",
+          "start": 24.25,
+          "end": 30.312,
+          "summary": "Plasma cloud tears across space at >1,800 mi/s with glowing speed streaks"
+        },
+        {
+          "id": "S06",
+          "start": 30.312,
+          "end": 36.375,
+          "summary": "Zoom into NASA STEREO-A spacecraft braced in deep space"
+        },
+        {
+          "id": "S07",
+          "start": 36.375,
+          "end": 42.438,
+          "summary": "Plasma shockwave slams into STEREO-A; telemetry spikes, shield halo flashes cyan"
+        },
+        {
+          "id": "S08",
+          "start": 42.438,
+          "end": 48.5,
+          "summary": "Top-down Solar System clock: Sun rotates, red beam sweeps past Earth orbit"
+        },
+        {
+          "id": "S09",
+          "start": 48.5,
+          "end": 54.562,
+          "summary": "Clock rewinds -9 DAYS; Earth slides directly into the red firing cone"
+        },
+        {
+          "id": "S10",
+          "start": 54.562,
+          "end": 60.625,
+          "summary": "Earth night-side city lights ripple and snap dark sector by sector"
+        },
+        {
+          "id": "S11",
+          "start": 60.625,
+          "end": 66.688,
+          "summary": "Title card blooms out of darkened globe: THE STORM THAT MISSED"
+        },
+        {
+          "id": "S12",
+          "start": 66.688,
+          "end": 72.75,
+          "summary": "Camera zooms smoothly into glowing solar limb transitioning to 1859"
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "The Night the Sky Ran the Wires",
+      "start": 72.75,
+      "end": 172.3,
+      "dur": 99.55,
+      "words": [],
+      "shots": [
+        {
+          "id": "S13",
+          "start": 0.0,
+          "end": 8.296,
+          "summary": "Retro-cosmos timeline scrubs back 2012 -> 1859; warm copper/amber shift"
+        },
+        {
+          "id": "S14",
+          "start": 8.296,
+          "end": 16.592,
+          "summary": "Victorian observatory dome silhouette; brass telescope tilts toward the Sun"
+        },
+        {
+          "id": "S15",
+          "start": 16.592,
+          "end": 24.887,
+          "summary": "Telescope eyepiece: Richard Carrington sunspot sketch flashes white-light flare"
+        },
+        {
+          "id": "S16",
+          "start": 24.887,
+          "end": 33.183,
+          "summary": "Comparison bar race: normal CME (2-4 DAYS) vs Carrington CME (17.6 HOURS)"
+        },
+        {
+          "id": "S17",
+          "start": 33.183,
+          "end": 41.479,
+          "summary": "Earth engulfed by luminous magenta, cyan, emerald aurora curtains rolling south"
+        },
+        {
+          "id": "S18",
+          "start": 41.479,
+          "end": 49.775,
+          "summary": "Globe pins light up sequentially: CARIBBEAN, HAWAII, MEXICO"
+        },
+        {
+          "id": "S19",
+          "start": 49.775,
+          "end": 58.071,
+          "summary": "Rocky Mountain ridges: tiny miner tents glow; false sunrise horizon at 1:00 AM"
+        },
+        {
+          "id": "S20",
+          "start": 58.071,
+          "end": 66.367,
+          "summary": "Camera dives into 1859 telegraph office; copper wires hum along wooden poles"
+        },
+        {
+          "id": "S21",
+          "start": 66.367,
+          "end": 74.662,
+          "summary": "Close-up brass telegraph key sparking coral/gold arcs from induced current"
+        },
+        {
+          "id": "S22",
+          "start": 74.662,
+          "end": 82.958,
+          "summary": "Paper tape curls out with dots/dashes; battery box sits unplugged glowing"
+        },
+        {
+          "id": "S23",
+          "start": 82.958,
+          "end": 91.254,
+          "summary": "Macro zoom-out: Earth wrapped in sparse thin copper telegraph threads"
+        },
+        {
+          "id": "S24",
+          "start": 91.254,
+          "end": 99.55,
+          "summary": "Thin copper threads multiply into modern continent-spanning high-voltage grids"
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "Ninety-Two Seconds",
+      "start": 172.3,
+      "end": 249.0,
+      "dur": 76.7,
+      "words": [],
+      "shots": [
+        {
+          "id": "S25",
+          "start": 0.0,
+          "end": 6.392,
+          "summary": "Calendar flips to MARCH 13, 1989; deep cold indigo winter atmosphere"
+        },
+        {
+          "id": "S26",
+          "start": 6.392,
+          "end": 12.783,
+          "summary": "Sunspot cluster NOAA 5395 boils on solar face, ejecting teal-coral wave"
+        },
+        {
+          "id": "S27",
+          "start": 12.783,
+          "end": 19.175,
+          "summary": "Auroras spill far south over North America reaching TEXAS and FLORIDA"
+        },
+        {
+          "id": "S28",
+          "start": 19.175,
+          "end": 25.567,
+          "summary": "Camera descends over dark snowy Quebec; tiny warm house windows sparkle"
+        },
+        {
+          "id": "S29",
+          "start": 25.567,
+          "end": 31.958,
+          "summary": "Cross-section beneath Quebec: violet Canadian Shield igneous bedrock blocks current"
+        },
+        {
+          "id": "S30",
+          "start": 31.958,
+          "end": 38.35,
+          "summary": "Orange DC arrows bounce off rock layer straight up into towering power pylons"
+        },
+        {
+          "id": "S31",
+          "start": 38.35,
+          "end": 44.742,
+          "summary": "Digital clock snaps to 2:45 AM with pulsing crimson timer ring 00:00"
+        },
+        {
+          "id": "S32",
+          "start": 44.742,
+          "end": 51.133,
+          "summary": "Static compensator coils glow cherry-red; warning gauges sweep past redline"
+        },
+        {
+          "id": "S33",
+          "start": 51.133,
+          "end": 57.525,
+          "summary": "Relay switches pop open in domino sequence down James Bay corridor"
+        },
+        {
+          "id": "S34",
+          "start": 57.525,
+          "end": 63.917,
+          "summary": "Timer hits 01:32 (92 SECONDS); power dial plunges 9,400+ MW to 0"
+        },
+        {
+          "id": "S35",
+          "start": 63.917,
+          "end": 70.308,
+          "summary": "Isometric Quebec map: amber city blocks extinguish wave by wave (6 MILLION DARK)"
+        },
+        {
+          "id": "S36",
+          "start": 70.308,
+          "end": 76.7,
+          "summary": "Frozen skyline lingers beneath pulsing emerald auroras \u2014 quiet stillness"
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "The Magnetic Trap",
+      "start": 249.0,
+      "end": 353.2,
+      "dur": 104.2,
+      "words": [],
+      "shots": [
+        {
+          "id": "S37",
+          "start": 0.0,
+          "end": 8.683,
+          "summary": "Clean cosmos lab frame: Sun left, Earth right, silky cyan magnetic field arcs"
+        },
+        {
+          "id": "S38",
+          "start": 8.683,
+          "end": 17.367,
+          "summary": "Billion-ton magnetized plasma bubble forms with swirling internal vectors"
+        },
+        {
+          "id": "S39",
+          "start": 17.367,
+          "end": 26.05,
+          "summary": "Case 1: CME arrow points NORTH; Earth field deflects it like water on boulder"
+        },
+        {
+          "id": "S40",
+          "start": 26.05,
+          "end": 34.733,
+          "summary": "Case 2: CME arrow flips SOUTH (Bz SOUTH); crimson sparks ignite at bow shock"
+        },
+        {
+          "id": "S41",
+          "start": 34.733,
+          "end": 43.417,
+          "summary": "Magnetic reconnection: field lines snap, twist, peel open like a zipper"
+        },
+        {
+          "id": "S42",
+          "start": 43.417,
+          "end": 52.1,
+          "summary": "Solar wind particles funnel down polar cusps painting swirling aurora ribbons"
+        },
+        {
+          "id": "S43",
+          "start": 52.1,
+          "end": 60.783,
+          "summary": "Camera drops to Earth crust: shifting magnetic lines induce rippling ground rings"
+        },
+        {
+          "id": "S44",
+          "start": 60.783,
+          "end": 69.467,
+          "summary": "Transmission lines stretch like giant glowing antennas absorbing DC surges"
+        },
+        {
+          "id": "S45",
+          "start": 69.467,
+          "end": 78.15,
+          "summary": "Cutaway of massive High-Voltage Transformer: copper windings & iron core"
+        },
+        {
+          "id": "S46",
+          "start": 78.15,
+          "end": 86.833,
+          "summary": "Steady DC enters one side; magnetic flux waves shove wildly off-center (saturation)"
+        },
+        {
+          "id": "S47",
+          "start": 86.833,
+          "end": 95.517,
+          "summary": "Iron core shifts cyan -> amber -> glowing coral heat waves in oil tank"
+        },
+        {
+          "id": "S48",
+          "start": 95.517,
+          "end": 104.2,
+          "summary": "Winding sparks cleanly; pull back revealing thousands of interconnected HVTs"
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "The Dominoes",
+      "start": 353.2,
+      "end": 430.2,
+      "dur": 77.0,
+      "words": [],
+      "shots": [
+        {
+          "id": "S49",
+          "start": 0.0,
+          "end": 6.417,
+          "summary": "Isometric miniature modern city glowing with clean cyan/gold circuits"
+        },
+        {
+          "id": "S50",
+          "start": 6.417,
+          "end": 12.833,
+          "summary": "One central HVT pops crimson; shockwave ring ripples through substation"
+        },
+        {
+          "id": "S51",
+          "start": 12.833,
+          "end": 19.25,
+          "summary": "Supply-chain blueprint: custom transformer calendar ticks MONTHS -> 1+ YEAR"
+        },
+        {
+          "id": "S52",
+          "start": 19.25,
+          "end": 25.667,
+          "summary": "Domino row begins falling in spring-eased motion labeled POWER"
+        },
+        {
+          "id": "S53",
+          "start": 25.667,
+          "end": 32.083,
+          "summary": "Water tower & underground pump stall; pressure gauge drops emerald -> amber"
+        },
+        {
+          "id": "S54",
+          "start": 32.083,
+          "end": 38.5,
+          "summary": "Cell tower & data center switch to tiny battery bars draining 72H -> 24H -> 0%"
+        },
+        {
+          "id": "S55",
+          "start": 38.5,
+          "end": 44.917,
+          "summary": "Fuel pipeline valves freeze mid-flow; tanker trucks pause along dark highways"
+        },
+        {
+          "id": "S56",
+          "start": 44.917,
+          "end": 51.333,
+          "summary": "Camera zooms straight up past clouds into glowing ring of Low-Earth-Orbit satellites"
+        },
+        {
+          "id": "S57",
+          "start": 51.333,
+          "end": 57.75,
+          "summary": "Heated upper atmosphere puffs outward in violet-coral causing satellite drag"
+        },
+        {
+          "id": "S58",
+          "start": 57.75,
+          "end": 64.167,
+          "summary": "Static lightning crackles across solar panel; GPS timing lines drift out of sync"
+        },
+        {
+          "id": "S59",
+          "start": 64.167,
+          "end": 70.583,
+          "summary": "Global financial & aviation arcs flicker and drop off minimalist dark globe"
+        },
+        {
+          "id": "S60",
+          "start": 70.583,
+          "end": 77.0,
+          "summary": "Quiet pause: Earth from orbit with half its night-side golden web dimmed"
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "Forty-Five Minutes",
+      "start": 430.2,
+      "end": 501.8,
+      "dur": 71.6,
+      "words": [],
+      "shots": [
+        {
+          "id": "S61",
+          "start": 0.0,
+          "end": 5.967,
+          "summary": "Mood flip: cool emerald/sky accents brighten darkness \u2014 human ingenuity arrives"
+        },
+        {
+          "id": "S62",
+          "start": 5.967,
+          "end": 11.933,
+          "summary": "Sun-Earth diagram marks balance point L1 (1 MILLION MILES from Earth)"
+        },
+        {
+          "id": "S63",
+          "start": 11.933,
+          "end": 17.9,
+          "summary": "Stylized DSCOVR & ACE sentinel satellites orbit L1 in figure-8 halo paths"
+        },
+        {
+          "id": "S64",
+          "start": 17.9,
+          "end": 23.867,
+          "summary": "CME wall hits L1 first; satellite dish locks Earth firing bright cyan beam"
+        },
+        {
+          "id": "S65",
+          "start": 23.867,
+          "end": 29.833,
+          "summary": "Clean radial countdown dial appears: 15 - 45 MINUTES window ticking smoothly"
+        },
+        {
+          "id": "S66",
+          "start": 29.833,
+          "end": 35.8,
+          "summary": "Control room wall: glowing continental grid map lights up with alert rings"
+        },
+        {
+          "id": "S67",
+          "start": 35.8,
+          "end": 41.767,
+          "summary": "Vector console shifts glowing load paths away from high-risk corridors"
+        },
+        {
+          "id": "S68",
+          "start": 41.767,
+          "end": 47.733,
+          "summary": "Series capacitor bank cutaway snaps inline on a transmission tower"
+        },
+        {
+          "id": "S69",
+          "start": 47.733,
+          "end": 53.7,
+          "summary": "Alternating AC waves sail through capacitor while coral DC spikes bounce away"
+        },
+        {
+          "id": "S70",
+          "start": 53.7,
+          "end": 59.667,
+          "summary": "Controlled decoupling: transformer switches open safely into emerald standby"
+        },
+        {
+          "id": "S71",
+          "start": 59.667,
+          "end": 65.633,
+          "summary": "Grid splits into resilient glowing micro-islands rather than single collapse"
+        },
+        {
+          "id": "S72",
+          "start": 65.633,
+          "end": 71.6,
+          "summary": "CME washes overhead; harmless auroras dance above glowing city islands"
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "The Sky We Built Under",
+      "start": 501.8,
+      "end": 568.132,
+      "dur": 66.332,
+      "words": [],
+      "shots": [
+        {
+          "id": "S73",
+          "start": 0.0,
+          "end": 5.528,
+          "summary": "Calendar advances to MAY 2024; magenta/emerald auroras bloom over mid-latitudes"
+        },
+        {
+          "id": "S74",
+          "start": 5.528,
+          "end": 11.055,
+          "summary": "Tiny silhouettes pause holding phones toward glowing sky \u2014 calm wonder"
+        },
+        {
+          "id": "S75",
+          "start": 11.055,
+          "end": 16.583,
+          "summary": "Behind the scenes: subtle cyan monitoring pulses flick across power-grid maps"
+        },
+        {
+          "id": "S76",
+          "start": 16.583,
+          "end": 22.111,
+          "summary": "Side-by-side triad: 1859 (wire) \u00b7 1989 (tower) \u00b7 NOW (global living web)"
+        },
+        {
+          "id": "S77",
+          "start": 22.111,
+          "end": 27.638,
+          "summary": "Camera slowly orbits Earth revealing magnetic shields interlocking with engineering"
+        },
+        {
+          "id": "S78",
+          "start": 27.638,
+          "end": 33.166,
+          "summary": "Return to 2012 nine-day orbital clock surrounded by watchful L1 sentinel rings"
+        },
+        {
+          "id": "S79",
+          "start": 33.166,
+          "end": 38.694,
+          "summary": "Golden particle stream flows gently around bright protective magnetosphere"
+        },
+        {
+          "id": "S80",
+          "start": 38.694,
+          "end": 44.221,
+          "summary": "City lights flicker softly like fireflies staying bright under aurora veil"
+        },
+        {
+          "id": "S81",
+          "start": 44.221,
+          "end": 49.749,
+          "summary": "Camera pulls slowly back from Earth into glowing Solar System disk"
+        },
+        {
+          "id": "S82",
+          "start": 49.749,
+          "end": 55.277,
+          "summary": "Distant Sun pulses warmly in gold and coral \u2014 simply physics"
+        },
+        {
+          "id": "S83",
+          "start": 55.277,
+          "end": 60.804,
+          "summary": "Clean question fades in: The next storm is coming. Will we listen?"
+        },
+        {
+          "id": "S84",
+          "start": 60.804,
+          "end": 66.332,
+          "summary": "Minimal @Lessplained sign-off glow gently settles into deep cosmic indigo"
+        }
+      ]
+    }
+  ]
+}

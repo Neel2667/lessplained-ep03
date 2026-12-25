@@ -1,0 +1,42 @@
+{
+  "name": "kurzgesagt-cosmos-ep03",
+  "source": "doorlessai/explainer-video (styles/kurzgesagt-cosmos)",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "safe_margin": { "x": 96, "y": 72 },
+  "palette": {
+    "bg_deep": "#0B1020",
+    "slate": "#0F172A",
+    "violet": "#3D1662",
+    "indigo": "#364085",
+    "sky": "#78EBF9",
+    "cyan": "#38BDF8",
+    "water": "#56FFE8",
+    "emerald": "#10B981",
+    "lab": "#153E32",
+    "gold": "#FFD349",
+    "amber": "#F59E0B",
+    "peach": "#FFBC84",
+    "coral": "#FF5770",
+    "red": "#EF4444",
+    "magenta": "#ED278F",
+    "lav": "#C692C6",
+    "foam": "#F2FFFA",
+    "light": "#F8FAFC"
+  },
+  "fonts": {
+    "display": "PoppinsB",
+    "body": "PoppinsM",
+    "mono": "PoppinsR"
+  },
+  "motion": {
+    "micro_beat_sec": [1.5, 3.0],
+    "shot_avg_sec": [6.0, 8.0],
+    "dissolve_sec": 0.4,
+    "rules": [
+      "Continuous camera pans, zooms, parallax, and vector morphs over hard cuts",
+      "5-layer depth stack: cosmic backdrop -> distant parallax -> hero subject -> foreground framing -> glow/vignette",
+      "Pure deterministic function of t = frame / fps (no Math.random, timers, or network calls)"
+    ]
+  }
+}

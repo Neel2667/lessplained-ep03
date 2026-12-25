@@ -1,0 +1,12 @@
+node_modules/
+out/
+build/
+qc/
+audio/voice_raw/
+audio/sfx_kit/
+audio/sfx_lib/
+audio/music_lib/
+audio/long/voice.wav
+audio/long/music.wav
+audio/long/sfx.wav
+.DS_Store

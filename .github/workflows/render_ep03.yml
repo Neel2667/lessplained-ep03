@@ -1,0 +1,80 @@
+name: Render Ep03 (1080p 30fps)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render_chapter:
+    name: Render ${{ matrix.chapter }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        chapter: [ch01, ch02, ch03, ch04, ch05, ch06, ch07]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install @napi-rs/canvas
+        run: npm ci
+
+      - name: Render ${{ matrix.chapter }}
+        run: node render/render.mjs --chapter ${{ matrix.chapter }} --out out/${{ matrix.chapter }}.mp4 --fps 30
+
+      - name: Upload chapter clip
+        uses: actions/upload-artifact@v4
+        with:
+          name: chapter-${{ matrix.chapter }}
+          path: out/${{ matrix.chapter }}.mp4
+          retention-days: 7
+
+  mux_final:
+    name: Concat & Mux Final 1080p MP4
+    needs: render_chapter
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Download all chapter clips
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chapter-*
+          path: out/parts
+          merge-multiple: true
+
+      - name: Concat video & mux mastered audio
+        run: |
+          printf "file '%s'\n" \
+            "$PWD/out/parts/ch01.mp4" \
+            "$PWD/out/parts/ch02.mp4" \
+            "$PWD/out/parts/ch03.mp4" \
+            "$PWD/out/parts/ch04.mp4" \
+            "$PWD/out/parts/ch05.mp4" \
+            "$PWD/out/parts/ch06.mp4" \
+            "$PWD/out/parts/ch07.mp4" > out/concat.txt
+          ffmpeg -y -f concat -safe 0 -i out/concat.txt -i audio/long/master.flac \
+            -c:v copy -c:a aac -ar 48000 -b:a 192k -shortest -movflags +faststart out/long.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height,r_frame_rate,sample_rate -of default=noprint_wrappers=1 out/long.mp4
+
+      - name: Upload final 1080p video
+        uses: actions/upload-artifact@v4
+        with:
+          name: Ep03-Lessplained-1080p
+          path: out/long.mp4
+          retention-days: 14
